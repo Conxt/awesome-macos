@@ -872,6 +872,7 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 - [cracken](https://github.com/shmuelamar/cracken) - Fast password wordlist generator. ![Open Source][oss]
 - [Do Not Disturb](https://objective-see.com/products/dnd.html) - Detects and alerts you of physical access. ![Free][free]
 - [Geph](https://geph.io/en/) - Blast through censorship! ![Free][free]
+- [Hey Mac](https://heymacapp.com/) - Free, open-source face unlock and app locking for macOS. ![Open Source][oss] ![Free][free]
 - [Knock Knock](https://objective-see.com/products/knockknock.html) - See what's persistently installed on your Mac. ![Free][free]
 - [Little Snitch](https://www.obdev.at/products/littlesnitch/index.html) - Makes the invisible visible! ![Dollar][mon]
 - [Micro Snitch](https://www.obdev.at/products/microsnitch/index.html) - Know when someone spies on you! ![Dollar][mon]
