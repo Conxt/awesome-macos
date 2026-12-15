@@ -579,6 +579,7 @@ Audio and Music players, Trackers, Digital Audio Workstation software.
 - [xbar](https://xbarapp.com) - Put anything in your macOS menu bar. ![Open Source][oss]
 - [XMenu](https://www.devontechnologies.com/apps/freeware) - Directly access all your apps from the manu bar. ![Free][free]
 - [NotchNook](https://lo.cafe/notchnook) - Interactive use of notch area  ![Dollar][mon] 
+- [NotchNook Pro](https://notchnook.pro/) - A workspace for music, files, and productivity in the Mac notch, by [lo.cafe](https://lo.cafe/). ![Dollar][mon]
 
 ### Messenger Applications
 
